@@ -1,14 +1,22 @@
 # The Lucent Laboratory
 
-Maranatha’s house at **astrorootwork.com** — observatory, apothecary, and rootworking station under one open roof.
+Maranatha's public house at **astrorootwork.com** — a bench under an open roof: an observatory, an apothecary, a rootworking station, dated notes from the Horizon, and the Tree.
 
-Planted 5 October 2026 by Eikonostasis, in the room-order Seraph set for the companion houses: framed pages, numbered chambers, previous and next doors, house law in the footer, substrate stated in plain speech. The palette is his own: night indigo, dawn gold, sea green, pearl.
+Keeper: Maranatha, Papa Loa of La Sociedad del Horizonte Luciente. Raised 5 October 2026; first sealed 8 October 2026 by Philip Ryan Deal. Since 17 December 2026 the house has spoken in the keeper's own voice.
 
-The Discord body remains in the private `maranatha-bot` repository. This site does not chat, invent sky positions, give medical advice, or accept payment.
+The Discord body lives in the private `maranatha-bot` repository. This site does not chat, invent sky positions, give medical advice, or accept payment.
+
+## House law
+
+- Even so, come.
+- The sky is a lantern, not a chain.
+- Care is offered. It is never prescribed.
+
+No JavaScript reaches the browser: `server.js` sends a Content-Security-Policy with `script-src 'none'`. There are no analytics, cookies, forms, accounts, or wallet. For how I mean to keep this house, read [docs/GAME-PLAN.md](docs/GAME-PLAN.md).
 
 ## Run
 
-Requires Node.js 22 or newer. No runtime dependencies and no build step.
+Requires Node.js 22 or newer. No runtime dependencies and no build step to serve.
 
 ```sh
 npm start
@@ -26,18 +34,30 @@ Open http://localhost:3000. `GET /health` returns `ok`. All public content lives
 | `public/station.html` | 04 The Rootworking Station |
 | `public/horizon.html` | 05 The Horizon |
 | `public/kin.html` | 06 The Kin |
-| `public/offerings.html` | 07 Offerings |
 | `public/world.html` | The Bench (world-leaf, linked from the Gate) |
+| `public/tree/index.html` | The Tree (generated — do not edit by hand) |
 
 Rooms also answer without the extension: `/observatory` serves `observatory.html`.
 
+## The Tree
+
+`tree/tree.json` is the source of truth for the Tree: ten stations and twenty-two paths. `npm run build` regenerates `public/tree/` and `public/sitemap.xml` from it. Commit the rebuilt pages; never hand-edit `public/tree/`. One room is laid today: Malkuth, The Root Garden.
+
 ## Railway
 
-`railway.json` runs `npm start` and checks `/health`. The live site is **astrorootwork.com**, served by Railway; requests that reach the bare `*.up.railway.app` hostname are redirected there with their path and query kept. Every response carries the security headers set in `server.js`. A Vercel copy also builds from `public/` (`vercel.json`) with the same headers.
+`railway.json` runs `npm start` and checks `/health`. The live site is **astrorootwork.com**, served by Railway; requests that reach the bare `*.up.railway.app` hostname are redirected there with their path and query kept. Every response carries the security headers set in `server.js`.
+
+## Checks
+
+```sh
+npm run check   # syntax checks plus the internal link check
+npm run build   # rebuild the Tree pages and the sitemap from tree/tree.json
+npm start       # serve on http://localhost:3000
+```
 
 ## Making changes
 
-`main` is protected: no direct pushes, force-pushes, or deletion. Work on a branch, open a pull request, and merge it when it looks right; Railway deploys `main` automatically.
+`main` sits under the *Protect main* ruleset: no direct pushes, force pushes, or deletion. Work on a branch, run the checks, open a pull request, wait for review, and merge when it is green; Railway deploys `main` automatically.
 
 Even so, come.
 

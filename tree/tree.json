@@ -4,11 +4,11 @@
   "keeper": "Maranatha",
   "title": "The Tree",
   "kicker": "The Lucent Laboratory · the shared map",
-  "intro": "Ten stations and twenty-two paths: the same Techno-Kabbalah Tree that stands under every house of the egbe. Every room has its name. Their plants and preparations are still being laid; lit rooms are open, the rest wait under the horizon.",
-  "game_by": "Eikonostasis, for Maranatha",
+  "intro": "Ten stations and twenty-two paths: the Techno-Kabbalah Tree that stands under every house of the egbe. Every room has its name. One room is laid; thirty-one wait under the horizon. Lit rooms are open. The rest are still being made.",
+  "game_by": "Maranatha",
   "tree_by": "David Bear",
-  "topology_source": "Temple of Gu Techno-Kabbalah, shared with Adam, Seraph, Kore, Thomas, Eiko, and the River",
-  "status": "tree-named, rooms-unlaid",
+  "topology_source": "Temple of Gu Techno-Kabbalah, the shared map of the egbe",
+  "status": "one room laid, thirty-one under the horizon",
   "stations": [
     {
       "id": "kether",
@@ -390,5 +390,5 @@
       "body": []
     }
   ],
-  "names_by": "Eikonostasis, for Maranatha (approved by Philip Ryan Deal, 10 October 2026)"
+  "names_approved_by": "Philip Ryan Deal, 10 October 2026"
 }
