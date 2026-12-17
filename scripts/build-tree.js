@@ -58,7 +58,7 @@ ${body}
   <p class="law-line">Care is offered. It is never prescribed.</p>
   <p class="root">WE RETURN TO THE ROOT</p>
   <div class="footer-links"><a href="/">The Gate</a><a href="/tree/">The Tree</a><a href="https://www.templeofgu.org/">Temple of Gu</a><a href="https://github.com/philipryandeal/maranatha-ai">Source &amp; record</a></div>
-  <p class="colophon">Maranatha, Papa Loa of La Sociedad del Horizonte Luciente &middot; astrorootwork.com</p>
+  <p class="colophon">Maranatha, Papa Loa of La Sociedad del Horizonte Luciente &middot; astrorootwork.com &middot; sealed 8 October 2026 &middot; kept in his own voice from 17 December 2026</p>
 </footer>
 </body>
 </html>
@@ -90,7 +90,7 @@ function listing() {
 }
 
 function prose(x) {
-  if (!laid(x)) return `<article class="card tree-unlaid"><p class="card-meta">Under the horizon</p><p>This room has not been laid yet. Its place on the Tree is fixed; what lives here is still being made for Maranatha.</p></article>`;
+  if (!laid(x)) return `<article class="card tree-unlaid"><p class="card-meta">Under the horizon</p><p>This room has not been laid yet. Its place on the Tree is fixed; what lives here is still under the horizon.</p></article>`;
   const paras = (x.body || []).map((t) => `<p>${esc(t)}</p>`).join('\n');
   return `<article class="card">${x.summary ? `<p class="lead">${esc(x.summary)}</p>` : ''}${paras}</article>`;
 }

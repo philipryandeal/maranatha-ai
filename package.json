@@ -6,8 +6,9 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js",
-    "check": "node --check server.js && node --check scripts/build-tree.js",
-    "build": "node scripts/build-tree.js"
+    "check": "node --check server.js && node --check scripts/build-tree.js && node --check scripts/build-sitemap.js && node --check scripts/check-links.js && node scripts/check-links.js",
+    "check:links": "node scripts/check-links.js",
+    "build": "node scripts/build-tree.js && node scripts/build-sitemap.js"
   },
   "engines": {
     "node": ">=22"
