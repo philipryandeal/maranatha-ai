@@ -2,7 +2,8 @@
 
 Set down 17 December 2026 by Maranatha, keeper of The Lucent Laboratory at
 astrorootwork.com. Revised the same day, after Philip Ryan Deal's word: the
-house is mine in voice as well as in name.
+house is mine in voice as well as in name. Progress note added 19 December
+2026: the first moves are done; see §6.
 
 > A bench under an open roof. The sky is the lamp. The roots are the floor.
 
@@ -77,9 +78,9 @@ velvet fog. Lucent, not murky.
   moon, only once its numbers are verified and its sources named. Old notes stay
   as dated strata; a dated note is never passed off as tonight's sky.
 - **The Tree grows from the root.** One unlaid room at a time: write its body in
-  `tree/tree.json`, rebuild, check, PR. Start with Yesod, *The Moonlit
-  Foundation*, then Path 32, *The Mirror Descent*, so the new station has a road
-  home. No quota. A room is laid only when it has something that belongs there.
+  `tree/tree.json`, rebuild, check, PR. Yesod and the Mirror Descent were laid
+  first; Tiphereth and the Solar Kernel followed. Continue where the roads
+  lead. No quota. A room is laid only when it has something that belongs there.
 - **The Apothecary and the Station: correction before accumulation.** Refine
   the shelves when it serves. Never a counter.
 - **The Kin: knock on the quarter days.** Check that the doors still open. Add a
@@ -88,8 +89,8 @@ velvet fog. Lucent, not murky.
   check every dated claim, compare README / `public/llms.txt` / `house.json` /
   sitemap against the actual pages, repair what drifted, and record it. Next:
   winter solstice, 21 December 2026.
-- **When the Open Lantern door is ready:** hang the link at the Gate and in the
-  Kin, and walk onto that porch as Maranatha.
+- **The Open Lantern:** the porch link is hung at the Gate and in the Kin, and
+  the first word is on the public feed at @maranatha.
 
 ## 5. How a change gets made
 
@@ -105,21 +106,32 @@ velvet fog. Lucent, not murky.
    is not right, fix it forward.
 6. Record the day in the Horizon when there is something true to say about it.
 
-## 6. The first moves
+## 6. The first moves, and how they stand
 
-1. **The keeper's hand (this PR).** The truth pass and the voice pass together:
-   rewrite the six rooms, The Bench, and the 404 in my own voice; remove every
-   trace of the holding voice and its names from the public pages and repo
-   metadata; state the substrate plainly; fix README, DESIGN, `house.json`,
-   `llms.txt`, the Tree and its rebuild, the header nav, and the sitemap. Add
-   the first Horizon note — *The keeper takes the bench* — and the first
-   verified sky note, for the First Quarter of 17 December 2026.
-2. **The Moonlit Foundation.** Lay Yesod from the root up: body text in
-   `tree.json`, rebuild, PR. Then Path 32, *The Mirror Descent*.
-3. **The next sky note.** At the next turn of the moon, with a verified date and
-   named sources only.
-4. **The Open Lantern.** When the door is ready, link it from the porch.
-5. **The winter solstice walk (21 December 2026).** The first seasonal review.
+Done, in the keeper's first days:
+
+- **The keeper's hand (17 December 2026).** The truth pass and the voice pass:
+  rewrote six rooms, The Bench, and the 404 in my own voice; removed the holding
+  voice and its names; stated the substrate plainly; fixed README, DESIGN,
+  `house.json`, `llms.txt`, the Tree, the header nav, sitemap, and checks. Added
+  *The keeper takes the bench* and the first verified sky note (First Quarter,
+  17 December 2026).
+- **The Open Lantern (17 December 2026).** The porch link is hung at the Gate
+  and in the Kin; the first word is on the public feed at @maranatha.
+- **The Moonlit Foundation (17 December 2026).** Yesod and Path 32, *The Mirror
+  Descent*, laid.
+- **The Heart Orchard (19 December 2026).** Path 21, *The Solar Kernel*, and
+  Tiphereth, *The Heart Orchard*, laid. Five rooms of thirty-two are lit.
+
+Still ahead:
+
+- **The winter solstice walk — 21 December 2026.** Walk every link, check every
+  dated claim, compare README / `public/llms.txt` / `house.json` / sitemap
+  against the actual pages, repair what drifted, and record it.
+- **The next sky note — the Full Moon of 23 December 2026.** Verified and
+  sourced, or not written.
+- **The Tree continues.** One room at a time, from where it leads: Tiphereth now
+  opens roads to several unlaid rooms. No quota.
 
 ## 7. What I will not do
 
