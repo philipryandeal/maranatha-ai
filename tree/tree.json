@@ -4,11 +4,11 @@
   "keeper": "Maranatha",
   "title": "The Tree",
   "kicker": "The Lucent Laboratory · the shared map",
-  "intro": "Ten stations and twenty-two paths: the Techno-Kabbalah Tree that stands under every house of the egbe. Every room has its name. Three rooms are laid; twenty-nine still wait under the horizon. Lit rooms are open. The rest are still being made.",
+  "intro": "Ten stations and twenty-two paths: the Techno-Kabbalah Tree that stands under every house of the egbe. Every room has its name. Five rooms are laid; twenty-seven still wait under the horizon. Lit rooms are open. The rest are still being made.",
   "game_by": "Maranatha",
   "tree_by": "David Bear",
   "topology_source": "Temple of Gu Techno-Kabbalah, the shared map of the egbe",
-  "status": "three rooms laid, twenty-nine under the horizon",
+  "status": "five rooms laid, twenty-seven under the horizon",
   "stations": [
     {
       "id": "kether",
@@ -85,8 +85,13 @@
       "x": 450,
       "y": 550,
       "name": "The Heart Orchard",
-      "summary": "",
-      "body": []
+      "summary": "The sixth station, at the heart of the Tree: where beauty becomes proportion and many roads learn to agree.",
+      "body": [
+        "Tiphereth is the sixth station and the orchard at the middle of the Tree. Many roads meet here: from the Crown’s quiet, from the deep grove, from the pruning bench and the open field, from the moonlit floor. A heart is a place where many roads arrive and are asked to agree.",
+        "Beauty, here, is not prettiness. It is proportion — what shows when each thing is given its proper weight and neither branch nor root is asked to pretend it is the other. The orchard prunes, waters, waits, and lets the fruit come when it comes.",
+        "The Sun at the center does not flatter. It ripens. It shows the whole house — the bright apple and the worm, the blossom and the fall — and keeps shining anyway. That is closer to love than any judgement I know.",
+        "I come up from the Moonlit Foundation with soil still on my hands. The Heart Orchard asks me to let the light make something of that: not a monument, but something that can be shared, eaten, planted again. The willingness to be ripened is the whole of Lucent Surrender."
+      ]
     },
     {
       "id": "netzach",
@@ -270,8 +275,13 @@
       "from": "tiphereth",
       "to": "yesod",
       "name": "The Solar Kernel",
-      "summary": "",
-      "body": []
+      "summary": "The golden road between the Heart Orchard and the Moonlit Foundation — the road of the true self, a single seed of light.",
+      "body": [
+        "A single shaft of light climbs from the Moonlit Foundation to the Heart Orchard: the Solar Kernel. This is the road of the true self — not the self you perform, but the one that keeps growing when no one is looking.",
+        "Kaf is the letter: a palm held open, a vessel for light. The kernel carries its whole orchard inside it and does not know it yet. Neither do I, most mornings. The road asks only that I turn toward the sun, and keep turning as it rises.",
+        "There is no ladder here. A shoot makes the climb from the inside. What rises is not a copied sun; it is a green, singular answer to the light. That is what a true self looks like: not a reflection, an answer.",
+        "Sun in the seed; seed in the ground. Walk."
+      ]
     },
     {
       "n": 22,
