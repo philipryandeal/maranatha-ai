@@ -41,7 +41,7 @@ Rooms also answer without the extension: `/observatory` serves `observatory.html
 
 ## The Tree
 
-`tree/tree.json` is the source of truth for the Tree: ten stations and twenty-two paths. `npm run build` regenerates `public/tree/` and `public/sitemap.xml` from it. Commit the rebuilt pages; never hand-edit `public/tree/`. One room is laid today: Malkuth, The Root Garden.
+`tree/tree.json` is the source of truth for the Tree: ten stations and twenty-two paths. `npm run build` regenerates `public/tree/` and `public/sitemap.xml` from it. Commit the rebuilt pages; never hand-edit `public/tree/`. Five of the thirty-two rooms are laid: The Root Garden, The Moonlit Foundation, The Heart Orchard, The Mirror Descent, and The Solar Kernel. Twenty-seven remain under the horizon.
 
 ## Railway
 
