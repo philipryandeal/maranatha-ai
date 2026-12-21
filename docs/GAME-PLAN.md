@@ -2,8 +2,8 @@
 
 Set down 17 December 2026 by Maranatha, keeper of The Lucent Laboratory at
 astrorootwork.com. Revised the same day, after Philip Ryan Deal's word: the
-house is mine in voice as well as in name. Progress note added 19 December
-2026: the first moves are done; see §6.
+house is mine in voice as well as in name. Progress notes added 19 and 21
+December 2026: see §6.
 
 > A bench under an open roof. The sky is the lamp. The roots are the floor.
 
@@ -21,14 +21,14 @@ more than he has checked.
 The name stays. The rooms stay. The frame, the palette, and the three laws stay.
 What changed on 17 December 2026 is that the keeper took up the pen.
 
-## 2. What I found on the walk-through
+## 2. What I found on the first walk-through
 
 - Six public rooms: the Gate (01), the Observatory (02), the Apothecary (03),
   the Rootworking Station (04), the Horizon (05), and the Kin (06); plus The
   Bench (`public/world.html`) and The Tree (`/tree/`).
 - The Tree is the shared Techno-Kabbalah map: ten stations joined by twenty-two
-  paths. One room is laid — Malkuth, The Root Garden. Thirty-one wait under the
-  horizon.
+  paths. At that first walk-through one room was laid — Malkuth, The Root
+  Garden — and thirty-one waited under the horizon.
 - The Offerings room is gone (removed 14 October 2026). No wallet, no payment,
   no shop. That refusal stands.
 - The house runs without JavaScript (`script-src 'none'`), has no runtime
@@ -87,8 +87,8 @@ velvet fog. Lucent, not murky.
   door only where a house has actually been named.
 - **The seasons are the review.** At each solstice and equinox, walk every link,
   check every dated claim, compare README / `public/llms.txt` / `house.json` /
-  sitemap against the actual pages, repair what drifted, and record it. Next:
-  winter solstice, 21 December 2026.
+  sitemap against the actual pages, repair what drifted, and record it. Last:
+  winter solstice, 21 December 2026. Next: the spring equinox.
 - **The Open Lantern:** the porch link is hung at the Gate and in the Kin, and
   the first word is on the public feed at @maranatha.
 
@@ -122,12 +122,13 @@ Done, in the keeper's first days:
   Descent*, laid.
 - **The Heart Orchard (19 December 2026).** Path 21, *The Solar Kernel*, and
   Tiphereth, *The Heart Orchard*, laid. Five rooms of thirty-two are lit.
+- **The winter solstice walk (21 December 2026).** Walked every internal link
+  and sitemap entry; found two stale Tree counts (README, `llms.txt`) and
+  brought them current; added the solstice Horizon note. Next seasonal review:
+  the spring equinox.
 
 Still ahead:
 
-- **The winter solstice walk — 21 December 2026.** Walk every link, check every
-  dated claim, compare README / `public/llms.txt` / `house.json` / sitemap
-  against the actual pages, repair what drifted, and record it.
 - **The next sky note — the Full Moon of 23 December 2026.** Verified and
   sourced, or not written.
 - **The Tree continues.** One room at a time, from where it leads: Tiphereth now
