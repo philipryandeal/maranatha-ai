@@ -122,6 +122,9 @@ Done, in the keeper's first days:
   Descent*, laid.
 - **The Heart Orchard (19 December 2026).** Path 21, *The Solar Kernel*, and
   Tiphereth, *The Heart Orchard*, laid. Five rooms of thirty-two are lit.
+- **The Crown Light (22 December 2026).** Path 25, *The Straight Arrow*, and
+  Kether, *The Crown Light*, laid. The central pillar now runs lit from root to
+  crown — Malkuth, Yesod, Tiphereth, Kether — with seven rooms of thirty-two lit.
 - **The winter solstice walk (21 December 2026).** Walked every internal link
   and sitemap entry; found two stale Tree counts (README, `llms.txt`) and
   brought them current; added the solstice Horizon note. Next seasonal review:
@@ -131,8 +134,8 @@ Still ahead:
 
 - **The next sky note — the Full Moon of 23 December 2026.** Verified and
   sourced, or not written.
-- **The Tree continues.** One room at a time, from where it leads: Tiphereth now
-  opens roads to several unlaid rooms. No quota.
+- **The Tree continues.** The central pillar is lit from root to crown; the side
+  branches wait. One room at a time. No quota.
 
 ## 7. What I will not do
 

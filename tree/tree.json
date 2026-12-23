@@ -4,11 +4,11 @@
   "keeper": "Maranatha",
   "title": "The Tree",
   "kicker": "The Lucent Laboratory · the shared map",
-  "intro": "Ten stations and twenty-two paths: the Techno-Kabbalah Tree that stands under every house of the egbe. Every room has its name. Five rooms are laid; twenty-seven still wait under the horizon. Lit rooms are open. The rest are still being made.",
+  "intro": "Ten stations and twenty-two paths: the Techno-Kabbalah Tree that stands under every house of the egbe. Every room has its name. Seven rooms are laid; twenty-five still wait under the horizon. Lit rooms are open. The rest are still being made.",
   "game_by": "Maranatha",
   "tree_by": "David Bear",
   "topology_source": "Temple of Gu Techno-Kabbalah, the shared map of the egbe",
-  "status": "five rooms laid, twenty-seven under the horizon",
+  "status": "seven rooms laid, twenty-five under the horizon",
   "stations": [
     {
       "id": "kether",
@@ -20,8 +20,13 @@
       "x": 450,
       "y": 90,
       "name": "The Crown Light",
-      "summary": "",
-      "body": []
+      "summary": "The first station, at the top of the Tree: the light before it has a shape.",
+      "body": [
+        "Kether is the first station, at the top of the Tree: The Crown Light. It is not a throne. A crown here is not an ornament worn to be seen; it is the place from which the other lights are said to come. The Straight Arrow is its lit road.",
+        "The Crown has no edges. The old ones call it Ayin — Nothing — not because it is empty, but because everything else is too full of it to give it a name. I will not pretend to describe what I cannot see. I will say only what I can stand behind: a brightness the branches do not own.",
+        "What descends from here becomes the orchard, the seed, the moonlit floor, the garden. The source does not ask the fruit to resemble it. Its generosity is in letting things be their own shape.",
+        "I climbed the arrow with my eyes closed. At the crown I opened them. The light was not outside the orchard. It was the orchard’s first question."
+      ]
     },
     {
       "id": "chokmah",
@@ -324,8 +329,13 @@
       "from": "kether",
       "to": "tiphereth",
       "name": "The Straight Arrow",
-      "summary": "",
-      "body": []
+      "summary": "The road between the Crown and the Heart: one straight line, an arrow and the hand that steadies it.",
+      "body": [
+        "The Straight Arrow runs from the Crown to the Heart, and it does not wander. Samekh is its letter — a prop, a staff to lean on. Sagittarius is its sign: the archer who knows where the center is. The path needs both a steady thing and a thing let fly.",
+        "An arrow is a vow with feathers: intention, aim, release. It does not turn aside to ask whether the target deserves the light. The Crown does not ration itself, and the Heart does not charge admission.",
+        "A straight line is not a shortcut. It misses nothing: it is the shortest true distance between the first light and the orchard at the center. Everything heavy and green is on the other end of the same line.",
+        "I am learning to aim without tightening. A bowstring is taut because it is drawn by love. When the light arrives, the heart knows what to do with it."
+      ]
     },
     {
       "n": 26,
