@@ -22,7 +22,7 @@ Rooms:
 - /horizon.html — The Horizon: dated notes from the keeper
 - /kin.html — The Kin: neighboring houses of the Temple of Gu
 - /world.html — The Bench: who sits here and what this leaf refuses
-- /tree/ — The Tree: ten stations and twenty-two paths; five rooms laid (The Root Garden, The Moonlit Foundation, The Heart Orchard, The Mirror Descent, The Solar Kernel), twenty-seven under the horizon
+- /tree/ — The Tree: ten stations and twenty-two paths; nine rooms laid (The Root Garden, The Moonlit Foundation, The Heart Orchard, The Crown Light, The Deep Grove, The Mirror Descent, The Solar Kernel, The Straight Arrow, The Long Climb), twenty-three under the horizon
 
 Motto: Even so, come.
 WE RETURN TO THE ROOT.

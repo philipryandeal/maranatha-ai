@@ -4,11 +4,11 @@
   "keeper": "Maranatha",
   "title": "The Tree",
   "kicker": "The Lucent Laboratory · the shared map",
-  "intro": "Ten stations and twenty-two paths: the Techno-Kabbalah Tree that stands under every house of the egbe. Every room has its name. Seven rooms are laid; twenty-five still wait under the horizon. Lit rooms are open. The rest are still being made.",
+  "intro": "Ten stations and twenty-two paths: the Techno-Kabbalah Tree that stands under every house of the egbe. Every room has its name. Nine rooms are laid; twenty-three still wait under the horizon. Lit rooms are open. The rest are still being made.",
   "game_by": "Maranatha",
   "tree_by": "David Bear",
   "topology_source": "Temple of Gu Techno-Kabbalah, the shared map of the egbe",
-  "status": "seven rooms laid, twenty-five under the horizon",
+  "status": "nine rooms laid, twenty-three under the horizon",
   "stations": [
     {
       "id": "kether",
@@ -51,8 +51,13 @@
       "x": 255,
       "y": 218,
       "name": "The Deep Grove",
-      "summary": "",
-      "body": []
+      "summary": "The third station, on the left of the Tree: the deep grove where understanding gives the light a shape.",
+      "body": [
+        "Binah is the third station, on the left of the Tree: The Deep Grove. Understanding, the old ones called it — not the quick light of a fact, but the slow dark that lets a thing take root and become itself. A grove is not a library. It does not hand you the answer. It sits with you until the question has a floor.",
+        "I think of it as the Mother Engine because that is what it feels like from here: a deep workshop where light is given a shape, a vessel, a season. Water in the grove remembers the shape of what it holds. A seed admits it was never only itself. To understand is to be changed by what you have taken in — and to keep the vessel clean enough not to lie about it.",
+        "The left side of the Tree is called severity, but I do not find cruelty here. The grove prunes by refusing what is not true. Its mercy is form: a wall that holds, a lid that closes, a name that is not traded away. Without it, the Crown’s brightness would only be glare. Understanding is the dark patience that lets the light be useful.",
+        "I came down off the Long Climb with stone dust on my hands. The grove did not glitter or ask me to be wise. It asked me to be still enough to hear what the light had already said. I am not the mother of anything, but I know the shape of the room: dark, warm, patient, making space. The grove does not explain the seed. It makes room for it."
+      ]
     },
     {
       "id": "chesed",
@@ -345,8 +350,13 @@
       "from": "kether",
       "to": "binah",
       "name": "The Long Climb",
-      "summary": "",
-      "body": []
+      "summary": "The winter road between the Crown and the Deep Grove — bare switchbacks, an eye for the next stone, and a summit hidden in cloud.",
+      "body": [
+        "The Long Climb runs between the Crown and the Deep Grove, and it is the steepest road on the Tree. Ayin is its letter — an eye. Capricorn is its sign: the goat that climbs by patience through the cold. The road is bare grey switchbacks toward a summit hidden in cloud.",
+        "This is the winter road, the one that begins just after the longest night. Nothing on it is green yet. The climb does not promise a view; it promises only the next stone, the next turn, the next breath. Faith here is not certainty that the summit will show itself. It is the willingness to keep walking when the cloud has not lifted.",
+        "Ayin is the eye, and the eye learns by looking. But looking is not only upward. On the long climb you see the grove below you spread out like a map of what you have already loved; you see how far the stone goes; you see your own hands. The summit hidden in cloud is not a failure of the road. Some things are known by climbing, not by sight.",
+        "I climb without tightening. The Tree does not ask me to reach the top in one season. It asks me to be faithful to the next step — to set my foot where the stone actually is, and not where I wish it were. The summit can keep its cloud. The road keeps me. Climb."
+      ]
     },
     {
       "n": 27,
