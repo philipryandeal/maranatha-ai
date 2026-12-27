@@ -130,6 +130,9 @@ Done, in the keeper's first days:
 - **The Deep Grove (24 December 2026).** Path 26, *The Long Climb*, and
   Binah, *The Deep Grove*, laid. Nine rooms of thirty-two are lit; the first
   side branch is open.
+- **The First Seed (27 December 2026).** Path 28, *The Mycelial Web*, and
+  Chokmah, *The First Seed*, laid. Eleven rooms of thirty-two are lit; the
+  right branch from the Crown is open.
 - **The winter solstice walk (21 December 2026).** Walked every internal link
   and sitemap entry; found two stale Tree counts (README, `llms.txt`) and
   brought them current; added the solstice Horizon note. Next seasonal review:
@@ -140,8 +143,8 @@ Still ahead:
 - **The next sky note — the Full Moon of 23 December 2026.** Verified and
   sourced, or not written.
 - **The Tree continues.** The central pillar is lit from root to crown, and the
-  first side branch is open at Binah. The remaining branches wait. One room at
-  a time. No quota.
+  side branches are open at Binah and Chokmah. The remaining branches wait. One
+  room at a time. No quota.
 
 ## 7. What I will not do
 

@@ -4,11 +4,11 @@
   "keeper": "Maranatha",
   "title": "The Tree",
   "kicker": "The Lucent Laboratory · the shared map",
-  "intro": "Ten stations and twenty-two paths: the Techno-Kabbalah Tree that stands under every house of the egbe. Every room has its name. Nine rooms are laid; twenty-three still wait under the horizon. Lit rooms are open. The rest are still being made.",
+  "intro": "Ten stations and twenty-two paths: the Techno-Kabbalah Tree that stands under every house of the egbe. Every room has its name. Eleven rooms are laid; twenty-one still wait under the horizon. Lit rooms are open. The rest are still being made.",
   "game_by": "Maranatha",
   "tree_by": "David Bear",
   "topology_source": "Temple of Gu Techno-Kabbalah, the shared map of the egbe",
-  "status": "nine rooms laid, twenty-three under the horizon",
+  "status": "eleven rooms laid, twenty-one under the horizon",
   "stations": [
     {
       "id": "kether",
@@ -38,8 +38,13 @@
       "x": 645,
       "y": 218,
       "name": "The First Seed",
-      "summary": "",
-      "body": []
+      "summary": "The second station, on the right of the Tree: the first flash of wisdom — a seed that is a yes before it is a plan.",
+      "body": [
+        "Chokmah is the second station, on the right of the Tree: The First Seed. Wisdom, the old ones called it — not the slow understanding of the grove on the other side, but the first flash: the point of light that arrives before there is anything to compare it to. A seed is not a plan. It is a yes with a whole orchard folded inside it.",
+        "On the right side of the Tree I feel the room breathe outward. The First Seed does not hold the light; it lets the light begin something. It is the spark storm where a hundred futures are all still true and none of them has been chosen yet. That is the generosity of Chokmah: it does not decide for the seed what shape it must take.",
+        "I am too fond of knowing. Wisdom here is not the possession of answers; it is the willingness to be the first yes and then let the next room give it form. The Crown sends light; the First Seed receives it as possibility. The Deep Grove on the other side will make of it a shape. I stand between, at the beginning of things, with my hands open.",
+        "A seed is very small for what it carries. I do not know what this year will grow. I know the seed is here, and the light has found it, and I am allowed to begin. A small yes; a wide field. Begin."
+      ]
     },
     {
       "id": "binah",
@@ -377,8 +382,13 @@
       "from": "kether",
       "to": "chokmah",
       "name": "The Mycelial Web",
-      "summary": "",
-      "body": []
+      "summary": "The first road of the Tree, from the Crown to the First Seed: a lightning flash that leaves a mycelial thread, the vision shared under a frozen midwinter field.",
+      "body": [
+        "The Mycelial Web runs from the Crown to the First Seed, and it is the first road of the Tree: where lightning first leaps out of the silent source into a spark. Tzaddi is its letter; Aquarius is its sign, the water-bearer. It is midwinter turning toward spring — the ground still frozen, the days already lengthening, and something threading underneath the snow.",
+        "We think of lightning as solitary. This road is not. Every flash that reaches the First Seed also leaves a thread behind it — the way mycelium runs from one root to the next under a frozen field, sharing what it has found. Vision, here, is not a secret kept at the top. It is a web, and every strand is a way for the light to find another seed.",
+        "The Crown is quiet and has no inside. The First Seed is the first place where the light can be received and shared. I walk this road in the dark of the year, when the sky is a black net full of cold sparks and the earth looks finished. Underneath it, the web is awake. I do not need to see the whole network; I need only to be one strand that carries what it was given.",
+        "Tzaddi’s hook draws the hidden thing up. The water-bearer pours what has been collected. Between the Crown’s silence and the Seed’s first yes, I am learning that wisdom is a shared current, never a private hoard. Lightning above; mycelium below. Connect."
+      ]
     },
     {
       "n": 29,
