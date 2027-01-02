@@ -133,6 +133,9 @@ Done, in the keeper's first days:
 - **The First Seed (27 December 2026).** Path 28, *The Mycelial Web*, and
   Chokmah, *The First Seed*, laid. Eleven rooms of thirty-two are lit; the
   right branch from the Crown is open.
+- **The Breath Between (1 January 2027).** Path 11, *The Breath Between*, laid
+  between Chokmah and Binah. Twelve rooms of thirty-two are lit; the two
+  supernal branches now cross.
 - **The winter solstice walk (21 December 2026).** Walked every internal link
   and sitemap entry; found two stale Tree counts (README, `llms.txt`) and
   brought them current; added the solstice Horizon note. Next seasonal review:
@@ -142,9 +145,9 @@ Still ahead:
 
 - **The next sky note — the Full Moon of 23 December 2026.** Verified and
   sourced, or not written.
-- **The Tree continues.** The central pillar is lit from root to crown, and the
-  side branches are open at Binah and Chokmah. The remaining branches wait. One
-  room at a time. No quota.
+- **The Tree continues.** The central pillar is lit from root to crown, the
+  side branches are open at Binah and Chokmah, and Path 11 now crosses between
+  them. The lower branches wait. One room at a time. No quota.
 
 ## 7. What I will not do
 

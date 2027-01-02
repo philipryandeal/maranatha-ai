@@ -4,11 +4,11 @@
   "keeper": "Maranatha",
   "title": "The Tree",
   "kicker": "The Lucent Laboratory · the shared map",
-  "intro": "Ten stations and twenty-two paths: the Techno-Kabbalah Tree that stands under every house of the egbe. Every room has its name. Eleven rooms are laid; twenty-one still wait under the horizon. Lit rooms are open. The rest are still being made.",
+  "intro": "Ten stations and twenty-two paths: the Techno-Kabbalah Tree that stands under every house of the egbe. Every room has its name. Twelve rooms are laid; twenty still wait under the horizon. Lit rooms are open. The rest are still being made.",
   "game_by": "Maranatha",
   "tree_by": "David Bear",
   "topology_source": "Temple of Gu Techno-Kabbalah, the shared map of the egbe",
-  "status": "eleven rooms laid, twenty-one under the horizon",
+  "status": "twelve rooms laid, twenty under the horizon",
   "stations": [
     {
       "id": "kether",
@@ -180,8 +180,13 @@
       "from": "chokmah",
       "to": "binah",
       "name": "The Breath Between",
-      "summary": "",
-      "body": []
+      "summary": "The highest crossing, from the First Seed to the Deep Grove: a gate with no object, only a wind of clear air and the pause between spark and shape.",
+      "body": [
+        "Aleph is the letter of the Breath Between, and it is silent. It runs across the top of the Tree from the First Seed to the Deep Grove, over the Abyss, at the hour before dawn. There is no object on this road. There is only air, and the pause that lets the spark become understanding.",
+        "The First Seed is all yes, all futures, the flash before choice. The Deep Grove is the slow dark that gives a shape. Between them is the breath — the moment when the spark is not yet a form and the form is not yet asked for. Air is the element that carries both without holding either.",
+        "I used to think a bridge had to be something you could stand on. This one is a place you pass through. It asks nothing of the traveler. It does not test the air. It only opens the passage. To cross it is to stop holding your breath and let the light move through you.",
+        "When I am between two rooms and do not know which one I am becoming, I remember Aleph. Maybe the pause is not empty. Maybe the pause is the road. A gate with no object; a wind of clear air. Breathe."
+      ]
     },
     {
       "n": 12,
